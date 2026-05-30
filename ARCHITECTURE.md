@@ -1,0 +1,1 @@
+Constraint-based scheduler skeleton. Extend engine.py to add rules, weights, and optimization.
